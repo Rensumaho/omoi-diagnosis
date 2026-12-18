@@ -1,0 +1,122 @@
+[
+  {
+    "key": "talkative",
+    "statement": "おしゃべり傾向は？",
+    "left": "おしゃべり",
+    "right": "無口"
+  },
+  {
+    "key": "friends",
+    "statement": "友達の数は？",
+    "left": "友達多い",
+    "right": "少ない"
+  },
+  {
+    "key": "gentle",
+    "statement": "人当たりは？",
+    "left": "優しい",
+    "right": "厳しい"
+  },
+  {
+    "key": "comedian",
+    "statement": "友達の間での振る舞いは？",
+    "left": "ボケる",
+    "right": "つっこむ"
+  },
+  {
+    "key": "serious",
+    "statement": "物事に対しての姿勢は？",
+    "left": "真面目",
+    "right": "不真面目"
+  },
+  {
+    "key": "smart",
+    "statement": "頭の良さは？",
+    "left": "賢い",
+    "right": "おバカ"
+  },
+  {
+    "key": "narcissist",
+    "statement": "自信は？",
+    "left": "ナルシスト",
+    "right": "自信欠如"
+  },
+  {
+    "key": "optimistic",
+    "statement": "物事の見方は？",
+    "left": "楽観的",
+    "right": "悲観的"
+  },
+  {
+    "key": "planned",
+    "statement": "事前準備は？",
+    "left": "計画的",
+    "right": "無計画"
+  },
+  {
+    "key": "emotional",
+    "statement": "判断の傾向は？",
+    "left": "感情的",
+    "right": "理性的"
+  },
+  {
+    "key": "sociable",
+    "statement": "人との距離は？",
+    "left": "社交的",
+    "right": "人見知り"
+  },
+  {
+    "key": "cooperative",
+    "statement": "周囲に合わせる？",
+    "left": "協調的",
+    "right": "反抗的"
+  },
+  {
+    "key": "patient",
+    "statement": "コツコツやる？",
+    "left": "忍耐強い",
+    "right": "飽きっぽい"
+  },
+  {
+    "key": "bold",
+    "statement": "リスクを取る？",
+    "left": "大胆",
+    "right": "慎重"
+  },
+  {
+    "key": "realistic",
+    "statement": "理想を重視する？",
+    "left": "現実的",
+    "right": "理想主義"
+  },
+  {
+    "key": "caring",
+    "statement": "面倒見は？",
+    "left": "世話好き",
+    "right": "放任主義"
+  },
+  {
+    "key": "flexible",
+    "statement": "信念を変える？",
+    "left": "柔軟",
+    "right": "頑固"
+  },
+  {
+    "key": "curious",
+    "statement": "新しいことへの姿勢は？",
+    "left": "好奇心旺盛",
+    "right": "保守的"
+  },
+  {
+    "key": "assertive",
+    "statement": "自己主張は？",
+    "left": "主導的",
+    "right": "控えめ"
+  },
+  {
+    "key": "decisive",
+    "statement": "決断の速さは？",
+    "left": "即断即決",
+    "right": "慎重に熟考"
+  }
+]

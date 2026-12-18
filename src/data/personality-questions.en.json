@@ -1,0 +1,122 @@
+[
+  {
+    "key": "talkative",
+    "statement": "How talkative are they?",
+    "left": "Very talkative",
+    "right": "Quiet"
+  },
+  {
+    "key": "friends",
+    "statement": "How many friends do they have?",
+    "left": "Many friends",
+    "right": "Few friends"
+  },
+  {
+    "key": "gentle",
+    "statement": "How do they treat others?",
+    "left": "Kind",
+    "right": "Strict"
+  },
+  {
+    "key": "comedian",
+    "statement": "How are they around friends?",
+    "left": "Jokester",
+    "right": "Straight man"
+  },
+  {
+    "key": "serious",
+    "statement": "How serious are they about things?",
+    "left": "Serious",
+    "right": "Not serious"
+  },
+  {
+    "key": "smart",
+    "statement": "How smart are they?",
+    "left": "Smart",
+    "right": "Silly"
+  },
+  {
+    "key": "narcissist",
+    "statement": "How confident are they?",
+    "left": "Very self-confident",
+    "right": "Lacks confidence"
+  },
+  {
+    "key": "optimistic",
+    "statement": "How do they view things?",
+    "left": "Optimistic",
+    "right": "Pessimistic"
+  },
+  {
+    "key": "planned",
+    "statement": "How do they prepare?",
+    "left": "Planned",
+    "right": "Spontaneous"
+  },
+  {
+    "key": "emotional",
+    "statement": "How do they make decisions?",
+    "left": "Emotional",
+    "right": "Logical"
+  },
+  {
+    "key": "sociable",
+    "statement": "How do they interact with people?",
+    "left": "Outgoing",
+    "right": "Shy"
+  },
+  {
+    "key": "cooperative",
+    "statement": "Do they go with the group?",
+    "left": "Cooperative",
+    "right": "Rebellious"
+  },
+  {
+    "key": "patient",
+    "statement": "Can they keep working steadily?",
+    "left": "Patient",
+    "right": "Gets bored easily"
+  },
+  {
+    "key": "bold",
+    "statement": "Do they take risks?",
+    "left": "Bold",
+    "right": "Cautious"
+  },
+  {
+    "key": "realistic",
+    "statement": "How idealistic are they?",
+    "left": "Realistic",
+    "right": "Idealistic"
+  },
+  {
+    "key": "caring",
+    "statement": "How caring are they?",
+    "left": "Nurturing",
+    "right": "Hands-off"
+  },
+  {
+    "key": "flexible",
+    "statement": "Do they change their beliefs?",
+    "left": "Flexible",
+    "right": "Stubborn"
+  },
+  {
+    "key": "curious",
+    "statement": "How do they face new things?",
+    "left": "Curious",
+    "right": "Conservative"
+  },
+  {
+    "key": "assertive",
+    "statement": "How assertive are they?",
+    "left": "Assertive",
+    "right": "Reserved"
+  },
+  {
+    "key": "decisive",
+    "statement": "How quickly do they decide?",
+    "left": "Quick to decide",
+    "right": "Thinks carefully"
+  }
+]

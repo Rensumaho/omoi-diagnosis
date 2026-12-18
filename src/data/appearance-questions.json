@@ -1,0 +1,122 @@
+[
+  {
+    "key": "height",
+    "statement": "身長は？",
+    "left": "低身長",
+    "right": "高身長"
+  },
+  {
+    "key": "build",
+    "statement": "体型は？",
+    "left": "細身",
+    "right": "がっしり"
+  },
+  {
+    "key": "muscular",
+    "statement": "筋肉量は？",
+    "left": "華奢",
+    "right": "筋肉質"
+  },
+  {
+    "key": "face_size",
+    "statement": "顔のサイズ感は？",
+    "left": "小顔",
+    "right": "大きめ"
+  },
+  {
+    "key": "face_shape",
+    "statement": "顔の形は？",
+    "left": "丸顔",
+    "right": "面長"
+  },
+  {
+    "key": "eyes_size",
+    "statement": "目の印象は？",
+    "left": "大きい目",
+    "right": "細い目"
+  },
+  {
+    "key": "eyes_shape",
+    "statement": "目元の雰囲気は？",
+    "left": "つり目",
+    "right": "たれ目"
+  },
+  {
+    "key": "nose",
+    "statement": "鼻の印象は？",
+    "left": "低め",
+    "right": "高め"
+  },
+  {
+    "key": "lips",
+    "statement": "唇の厚さは？",
+    "left": "薄い",
+    "right": "厚い"
+  },
+  {
+    "key": "skin",
+    "statement": "肌の色は？",
+    "left": "色白",
+    "right": "色黒"
+  },
+  {
+    "key": "hair_length",
+    "statement": "髪の長さは？",
+    "left": "短髪",
+    "right": "長髪"
+  },
+  {
+    "key": "hair_texture",
+    "statement": "髪質は？",
+    "left": "ストレート",
+    "right": "くせ毛"
+  },
+  {
+    "key": "fashion",
+    "statement": "服装の傾向は？",
+    "left": "シンプル",
+    "right": "派手"
+  },
+  {
+    "key": "cleanliness",
+    "statement": "清潔感は？",
+    "left": "ラフ",
+    "right": "清潔感強い"
+  },
+  {
+    "key": "age_impression",
+    "statement": "見た目年齢は？",
+    "left": "童顔",
+    "right": "大人っぽい"
+  },
+  {
+    "key": "gender_impression",
+    "statement": "雰囲気は？",
+    "left": "中性的",
+    "right": "男/女らしい"
+  },
+  {
+    "key": "cute_cool",
+    "statement": "印象は？",
+    "left": "かわいい系",
+    "right": "クール系"
+  },
+  {
+    "key": "soft_sharp",
+    "statement": "顔立ちは？",
+    "left": "柔らかい",
+    "right": "シャープ"
+  },
+  {
+    "key": "presence",
+    "statement": "存在感は？",
+    "left": "控えめ",
+    "right": "目立つ"
+  },
+  {
+    "key": "atmosphere",
+    "statement": "全体の雰囲気は？",
+    "left": "親近感",
+    "right": "怖い"
+  }
+]

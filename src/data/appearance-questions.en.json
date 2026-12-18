@@ -1,0 +1,122 @@
+[
+  {
+    "key": "height",
+    "statement": "Height?",
+    "left": "Shorter",
+    "right": "Taller"
+  },
+  {
+    "key": "build",
+    "statement": "Body build?",
+    "left": "Slim",
+    "right": "Solid"
+  },
+  {
+    "key": "muscular",
+    "statement": "Muscle tone?",
+    "left": "Delicate",
+    "right": "Muscular"
+  },
+  {
+    "key": "face_size",
+    "statement": "Face size?",
+    "left": "Smaller face",
+    "right": "Larger face"
+  },
+  {
+    "key": "face_shape",
+    "statement": "Face shape?",
+    "left": "Round",
+    "right": "Long"
+  },
+  {
+    "key": "eyes_size",
+    "statement": "Eye impression?",
+    "left": "Larger eyes",
+    "right": "Narrower eyes"
+  },
+  {
+    "key": "eyes_shape",
+    "statement": "Eye shape impression?",
+    "left": "Upturned",
+    "right": "Downturned"
+  },
+  {
+    "key": "nose",
+    "statement": "Nose impression?",
+    "left": "Lower bridge",
+    "right": "Higher bridge"
+  },
+  {
+    "key": "lips",
+    "statement": "Lip thickness?",
+    "left": "Thinner",
+    "right": "Fuller"
+  },
+  {
+    "key": "skin",
+    "statement": "Skin tone?",
+    "left": "Lighter",
+    "right": "Darker"
+  },
+  {
+    "key": "hair_length",
+    "statement": "Hair length?",
+    "left": "Short",
+    "right": "Long"
+  },
+  {
+    "key": "hair_texture",
+    "statement": "Hair texture?",
+    "left": "Straight",
+    "right": "Wavy/Curly"
+  },
+  {
+    "key": "fashion",
+    "statement": "Fashion style?",
+    "left": "Simple",
+    "right": "Bold"
+  },
+  {
+    "key": "cleanliness",
+    "statement": "Cleanliness impression?",
+    "left": "Casual",
+    "right": "Very clean"
+  },
+  {
+    "key": "age_impression",
+    "statement": "Looks age-wise?",
+    "left": "Younger looking",
+    "right": "More mature"
+  },
+  {
+    "key": "gender_impression",
+    "statement": "Overall vibe?",
+    "left": "Androgynous",
+    "right": "Masculine/Feminine"
+  },
+  {
+    "key": "cute_cool",
+    "statement": "Main impression?",
+    "left": "Cute",
+    "right": "Cool"
+  },
+  {
+    "key": "soft_sharp",
+    "statement": "Facial features?",
+    "left": "Soft",
+    "right": "Sharp"
+  },
+  {
+    "key": "presence",
+    "statement": "Presence?",
+    "left": "Subtle",
+    "right": "Stands out"
+  },
+  {
+    "key": "atmosphere",
+    "statement": "Overall atmosphere?",
+    "left": "Approachable",
+    "right": "Intimidating"
+  }
+]

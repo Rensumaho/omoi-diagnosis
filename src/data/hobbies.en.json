@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Visual Entertainment",
+    "hobbies": ["Movies", "TV Dramas", "Anime"]
+  },
+  {
+    "category": "Music",
+    "hobbies": ["Listening to Music", "Playing Instruments", "Karaoke"]
+  },
+  {
+    "category": "Games",
+    "hobbies": ["Console Games", "Mobile Games", "Board Games"]
+  },
+  {
+    "category": "Reading and Learning",
+    "hobbies": ["Books", "Manga", "Studying"]
+  },
+  {
+    "category": "Cafe and Food",
+    "hobbies": ["Cafe Hopping", "Food Tours", "Drinks"]
+  },
+  {
+    "category": "Cooking",
+    "hobbies": ["Cooking", "Baking Sweets", "Bread Making"]
+  },
+  {
+    "category": "Travel and Outings",
+    "hobbies": ["Travel", "Driving", "Walking"]
+  },
+  {
+    "category": "Sports",
+    "hobbies": ["Running", "Workout", "Ball Sports"]
+  },
+  {
+    "category": "Creative",
+    "hobbies": ["Photography", "Illustration", "Handmade Crafts"]
+  },
+  {
+    "category": "Fashion and Beauty",
+    "hobbies": ["Fashion", "Beauty", "Shopping"]
+  }
+]

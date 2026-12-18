@@ -1,0 +1,11 @@
+{
+  "title": "How to Use",
+  "openLabel": "Open Guide",
+  "closeLabel": "Close Guide",
+  "closeButton": "Close",
+  "steps": [
+    "Enter your own profile and your crush’s profile.",
+    "You can see a result even when only one person submits.",
+    "A mutual candidate appears when both sets of details match."
+  ]
+}

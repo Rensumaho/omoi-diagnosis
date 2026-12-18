@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Dancing_Script, Noto_Serif_JP } from "next/font/google";
 import { headers } from "next/headers";
 import "./globals.css";
 
@@ -7,6 +8,9 @@ import "./globals.css";
 const resolveHtmlLang = (value: string | null) => (value === "en" ? "en" : "ja");
 
 
+
+const serif = Noto_Serif_JP({ variable: "--font-serif", weight: ["400", "600"], subsets: ["latin"] });
+const script = Dancing_Script({ variable: "--font-script", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
@@ -47,7 +51,7 @@ export default async function RootLayout({
 
   return (
     <html lang={htmlLang}>
-      <body className="antialiased">
+      <body className={`${serif.variable} ${script.variable} antialiased`}>
         <div className="site-shell">
           <div className="site-main">{children}</div>
           <nav aria-label="Language" className="flex justify-center gap-4 p-4 text-sm">

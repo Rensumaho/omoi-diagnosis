@@ -774,7 +774,6 @@ export default function Home() {
                   and check your match
                 </p>
               </div>
-              <p className="hero-subtitle text-pretty">Use fictional names and profiles for this demo.</p>
               <div className="hero-flow-block">
                 <div className="hero-flow-grid">
                   <div className="hero-flow-item">

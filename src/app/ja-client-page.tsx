@@ -806,7 +806,6 @@ export default function Home() {
                   恋の答え合わせ
                 </p>
               </div>
-              <p className="hero-subtitle text-pretty">動作確認には架空の名前とプロフィールを使ってください。</p>
               <div className="hero-flow-block">
                 <div className="hero-flow-grid">
                   <div className="hero-flow-item">

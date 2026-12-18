@@ -31,5 +31,16 @@
   },
   "engines": {
     "node": ">=22"
+  },
+  "overrides": {
+    "micromatch": {
+      "picomatch": "2.3.2"
+    },
+    "postcss": {
+      "source-map-js": "1.2.2"
+    },
+    "@node-minify/terser": {
+      "terser": "5.51.3"
+    }
   }
 }

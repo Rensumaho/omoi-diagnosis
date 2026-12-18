@@ -17,14 +17,14 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-serif);
-  --font-mono: var(--font-serif);
+  --font-sans: var(--omoi-font-serif);
+  --font-mono: var(--omoi-font-serif);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-serif), serif;
+  font-family: var(--omoi-font-serif), serif;
   line-height: 1.5;
 }
 

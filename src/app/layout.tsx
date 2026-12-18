@@ -9,7 +9,7 @@ const resolveHtmlLang = (value: string | null) => (value === "en" ? "en" : "ja")
 
 
 
-const serif = Noto_Serif_JP({ variable: "--font-serif", weight: ["400", "600"], subsets: ["latin"] });
+const serif = Noto_Serif_JP({ variable: "--omoi-font-serif", weight: ["400", "600"], subsets: ["latin"] });
 const script = Dancing_Script({ variable: "--font-script", subsets: ["latin"] });
 
 export const metadata: Metadata = {
